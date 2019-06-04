@@ -1,4 +1,6 @@
-1. Make sure you can compile Blender master and follow all the Blender wiki instructions
+1. Make sure you can compile Blender master and follow all the Blender wiki instructions:
+
+[https://wiki.blender.org/wiki/Building_Blender](https://wiki.blender.org/wiki/Building_Blender)
 
 2. Add our github as a remote:
 
