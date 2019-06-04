@@ -26,6 +26,10 @@
 
 And now you will have your build in the bin folder.
 
+7. When you want to check if there is any update just make an update against our repo with this:
+
+`git pull boneMaster boneMaster`
+
 - NOTE TO LINUX USERS:
 
 You will need OpenImage Denoiser library, to get it just go to the blender git repo (usually `blender-git/blender/`) and do `make deps`, everything should go smoothly and you should have OpenImage Denoise library
