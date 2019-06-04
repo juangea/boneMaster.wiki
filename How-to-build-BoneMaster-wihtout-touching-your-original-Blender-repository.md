@@ -16,13 +16,22 @@
 
 `git pull boneMaster boneMaster`
 
-6. After that you can do:
+6. run `cmake-gui` to configure your build
+
+6.A Put the folder of the source code as the source code folder (well... obviously... ) usually `blender-git/blender`
+6.B Create an entirely new folder where you want to have your boneMaster build and point to that as the "Where to buiuld the binaries" folder
+
+7.A After that, if you are on linux you can go to the "where to build the binaries" folder and do:
 
 `Make -j 16`
 
 16 is the number of course of your computer, so replace it by your correct core amount
 
 `Make install -j 16`
+
+6.B - If you are on windows open the project with visual studio from `cmake-gui`after prepairing the project (you will be able to open it with the button inside `cmake-gui`)
+
+Be sure to change the build type from `Debug`to `Release` in case it's configured as debug
 
 And now you will have your build in the bin folder.
 
