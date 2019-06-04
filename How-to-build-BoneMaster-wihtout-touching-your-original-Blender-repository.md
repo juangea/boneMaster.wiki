@@ -25,7 +25,7 @@
 
 `Make -j 16`
 
-16 is the number of course of your computer, so replace it by your correct core amount
+16 is the number of cores in your CPU, so replace it by your correct core amount
 
 `Make install -j 16`
 
