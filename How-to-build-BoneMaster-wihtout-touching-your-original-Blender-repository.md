@@ -45,4 +45,7 @@ You will need OpenImage Denoiser library, to get it just go to the blender git r
 
 - NOTE TO WINDOWS USERS
 
-You will need OpenImage Denoiser library, but make deps don't work as smoothly on windows as on Linux, so better if you just download the OpenImage Denoiser library zip that is there in the releases folder on our github
+You will need OpenImage Denoiser library, but make deps don't work as smoothly on windows as on Linux, so better if you just download the OpenImage Denoiser library zip that is there in the releases folder on our github.
+
+Check the instructions and get the zip file here:
+[https://github.com/juangea/boneMaster/releases](https://github.com/juangea/boneMaster/releases)
