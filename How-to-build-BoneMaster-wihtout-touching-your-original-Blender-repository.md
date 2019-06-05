@@ -8,7 +8,7 @@
 
 3. Create a new branch for BoneMaster
 
-`git checkout -v boneMaster`
+`git checkout -b boneMaster`
 
 4. Confirm you are on BoneMaster branch
 
