@@ -18,6 +18,10 @@
 
 `git pull boneMaster boneMaster`
 
+Use the correct branch, for example boneMaster_290 or boneMaster_283
+
+`git pull boneMaster boneMaster_290`
+
 6. run `cmake-gui` to configure your build
 
 6.A Put the folder of the source code as the source code folder (well... obviously... ) usually `blender-git/blender`
